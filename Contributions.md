@@ -53,6 +53,8 @@ The following must be implemented and verified **before** UI polish or optional 
   * Investigate methods to sync the actual cursor position.
   * If syncing is not possible, design an alternative cursor indicator.
 
+> If absolutely no good options found for node we may resort to python.
+
 ### 5.2 Nut.js Evaluation
 
 * Nut.js is currently used, but alternatives should be evaluated.
