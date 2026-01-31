@@ -169,7 +169,7 @@ The following must be implemented and verified **before** UI polish or optional 
 
 ---
 
-## 11. Reference Projects
+## 11. Reference Projects utilizing virtual devices
 
 Useful references for design and input handling:
 
